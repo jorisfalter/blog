@@ -138,3 +138,11 @@
 /* homepage: audit + coaching row under the three sessions */
 .extras{margin-top:24px}
 .extras .skill-card{min-height:0}
+
+/* homepage: reviews under the stats */
+.reviews{margin-top:40px;text-align:center}
+.reviews .stars{font-size:14px;letter-spacing:.04em;color:#555}
+.reviews .stars span{color:#e8a400;letter-spacing:2px;margin-right:6px}
+.reviews .quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:20px}
+.reviews blockquote{margin:0;padding:18px;border:1px solid #eee;border-radius:10px;font-size:15px;line-height:1.5;text-align:left;font-style:normal}
+.reviews cite{display:block;margin-top:10px;font-size:12px;color:#888;font-style:normal}
