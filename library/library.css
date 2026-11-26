@@ -134,3 +134,7 @@
 .price-line b { color: #111; font-weight: 600; }
 .launch { text-align: center; font-family: Georgia, serif; font-size: 17px; color: #555; margin: -10px auto 36px; max-width: 640px; }
 .launch b { color: #111; background: #fff6d6; padding: 1px 6px; font-weight: 600; }
+
+/* homepage: audit + coaching row under the three sessions */
+.extras{margin-top:24px}
+.extras .skill-card{min-height:0}
