@@ -168,10 +168,14 @@
 @media (max-width:800px){.intro-grid{grid-template-columns:1fr;gap:24px}.intro-h{font-size:26px}}
 
 /* homepage: review gallery (masonry) */
-.reviews .gallery{display:block;columns:3 240px;column-gap:18px}
-.reviews .gallery blockquote{break-inside:avoid;margin:0 0 18px;background:#faf8f4;border-color:#efebe3}
-@media(max-width:600px){.reviews .gallery{columns:auto;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 16px;gap:12px;margin:20px -16px 0;padding:0 16px 8px;scrollbar-width:none}.reviews .gallery::-webkit-scrollbar{display:none}.reviews .gallery blockquote{flex:0 0 78%;margin:0;scroll-snap-align:start}}
-.wall-src{margin-top:6px;font-size:13px}
+.marquee{overflow:hidden;margin:22px -24px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee .track{display:flex;gap:16px;width:max-content;animation:marquee 60s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.marquee blockquote{flex:0 0 300px;margin:0;background:#faf8f4;border-color:#efebe3;display:flex;flex-direction:column;justify-content:space-between}
+@keyframes marquee{to{transform:translateX(calc(-50% - 8px))}}
+@media(max-width:600px){.marquee blockquote{flex-basis:250px}.marquee .track{animation-duration:45s}}
+@media(prefers-reduced-motion:reduce){.marquee{overflow-x:auto}.marquee .track{animation:none}}
+.wall-src{margin-top:18px;font-size:13px}
 .wall-src a{color:#888;text-decoration:none;border-bottom:1px solid #ddd}
 
 /* homepage offer: Every-style cards in our own light palette (2026-11-30) */
