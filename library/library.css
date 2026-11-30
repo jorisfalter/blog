@@ -172,6 +172,7 @@
 .marquee .track{display:flex;gap:16px;width:max-content;animation:marquee 60s linear infinite}
 .marquee:hover .track{animation-play-state:paused}
 .marquee blockquote{flex:0 0 300px;margin:0;background:#faf8f4;border-color:#efebe3;display:flex;flex-direction:column;justify-content:space-between}
+.marquee .job{font-size:16px;justify-content:flex-start;gap:6px}.marquee .st{display:block;color:#e8a400;letter-spacing:2px;font-size:14px}.marquee .job cite{margin-top:auto}
 @keyframes marquee{to{transform:translateX(calc(-50% - 8px))}}
 @media(max-width:600px){.marquee blockquote{flex-basis:250px}.marquee .track{animation-duration:45s}}
 @media(prefers-reduced-motion:reduce){.marquee{overflow-x:auto}.marquee .track{animation:none}}
