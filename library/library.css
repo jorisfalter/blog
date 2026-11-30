@@ -176,8 +176,6 @@
 @keyframes marquee{to{transform:translateX(calc(-50% - 8px))}}
 @media(max-width:600px){.marquee blockquote{flex-basis:250px}.marquee .track{animation-duration:45s}}
 @media(prefers-reduced-motion:reduce){.marquee{overflow-x:auto}.marquee .track{animation:none}}
-.wall-src{margin-top:18px;font-size:13px}
-.wall-src a{color:#888;text-decoration:none;border-bottom:1px solid #ddd}
 
 /* homepage offer: Every-style cards in our own light palette (2026-11-30) */
 .spots{text-align:center;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#999;margin:-10px 0 36px}
