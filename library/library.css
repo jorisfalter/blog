@@ -167,10 +167,11 @@
 .intro-note{font-size:13px;color:#999;font-style:italic;text-align:center;margin-top:10px}
 @media (max-width:800px){.intro-grid{grid-template-columns:1fr;gap:24px}.intro-h{font-size:26px}}
 
-/* homepage: short-quote wall under the review cards */
-.wall{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:22px}
-.wall q{font-size:14px;color:#555;background:#f6f4ef;border-radius:999px;padding:8px 16px;quotes:"“" "”"}
-.wall-src{margin-top:14px;font-size:13px}
+/* homepage: review gallery (masonry) */
+.reviews .gallery{display:block;columns:3 240px;column-gap:18px}
+.reviews .gallery blockquote{break-inside:avoid;margin:0 0 18px;background:#faf8f4;border-color:#efebe3}
+@media(max-width:600px){.reviews .gallery{columns:auto;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 16px;gap:12px;margin:20px -16px 0;padding:0 16px 8px;scrollbar-width:none}.reviews .gallery::-webkit-scrollbar{display:none}.reviews .gallery blockquote{flex:0 0 78%;margin:0;scroll-snap-align:start}}
+.wall-src{margin-top:6px;font-size:13px}
 .wall-src a{color:#888;text-decoration:none;border-bottom:1px solid #ddd}
 
 /* homepage offer: Every-style cards in our own light palette (2026-11-30) */
