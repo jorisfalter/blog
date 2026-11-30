@@ -172,3 +172,26 @@
 .wall q{font-size:14px;color:#555;background:#f6f4ef;border-radius:999px;padding:8px 16px;quotes:"“" "”"}
 .wall-src{margin-top:14px;font-size:13px}
 .wall-src a{color:#888;text-decoration:none;border-bottom:1px solid #ddd}
+
+/* homepage offer: Every-style cards in our own light palette (2026-11-30) */
+.spots{text-align:center;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#999;margin:-10px 0 36px}
+.spots b{color:#111;background:#fff4c2;padding:2px 8px;border-radius:3px}
+.offer{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1040px;margin:0 auto}
+.o-card{position:relative;border-radius:14px;padding:32px 26px 28px;text-align:left;display:flex;flex-direction:column}
+.o-card.t1{background:#f4f1ea}.o-card.t2{background:#eef1ec}.o-card.t3{background:#edf0f4}
+.o-num{position:absolute;top:22px;right:24px;font-size:12px;letter-spacing:2px;color:#aaa}
+.o-ic{display:inline-flex;width:52px;height:52px;border-radius:50%;background:#fff;align-items:center;justify-content:center;color:#333;margin-bottom:22px}
+.o-card h3,.o-wide h3{font-size:19px;font-weight:600;margin:0 0 6px;color:#111;letter-spacing:0}
+.o-card p,.o-wide p{font-size:15px;color:#666;line-height:1.45;margin:0}
+.o-card .o-price{margin:22px 0 18px;font-size:15px;color:#999}
+.o-price b{font-size:24px;color:#111;font-weight:600}
+.o-price s{color:#bbb;margin-left:4px}
+.o-btn{display:inline-block;margin-top:auto;align-self:flex-start;padding:10px 18px;border:1px solid #111;border-radius:999px;font-size:13px;color:#111;text-decoration:none;transition:background .2s,color .2s}
+.o-btn:hover{background:#111;color:#fff;text-decoration:none}
+.o-wide{display:grid;grid-template-columns:1fr 1fr auto;gap:28px;align-items:center;max-width:1040px;margin:20px auto 0;border:1px solid #eee;border-radius:14px;padding:24px 28px}
+.o-wide > div{display:grid;grid-template-columns:52px 1fr;column-gap:16px;align-items:center}
+.o-wide .o-ic{margin:0;background:#f4f1ea;grid-row:span 2}
+.o-wide p b{color:#111}
+.o-wide .o-btn{margin:0;text-align:center}
+.offer ~ .guarantee{font-size:16px;margin-top:28px}
+@media (max-width:800px){.offer{grid-template-columns:1fr}.o-wide{grid-template-columns:1fr}}
