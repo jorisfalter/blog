@@ -212,3 +212,4 @@
 .sector .where{margin-top:28px;font-size:15px;color:#777}
 @media(max-width:700px){.sector .case{grid-template-columns:1fr;padding:20px}.sector .offer{grid-template-columns:1fr}}
 .sector .cta{margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.sector .case.solo{display:block}.sector .case.solo p:not(.who){font-size:16px;color:#555;margin:0}
