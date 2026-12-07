@@ -249,3 +249,10 @@
   .ft-arrow { text-align: left; font-size: 16px; line-height: 1; }
   .ft-to { font-size: 19px; }
 }
+/* portfolio on mobile: clear break between cases */
+@media (max-width: 600px) {
+  .lib .cards { gap: 0; }
+  .lib .card { padding: 28px 0 32px; border-bottom: 1px solid #e6e6e6; }
+  .lib .card:first-child { padding-top: 0; }
+  .lib .card:last-child { border-bottom: 0; }
+}
