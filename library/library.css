@@ -227,3 +227,9 @@
 .bundle.small { font-size: 14px; color: #999; margin-top: 8px; }
 .skill-card .icon svg { color: #111; }
 .navbar-brand:not(:has(a))::after{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#e8571e;margin-left:-2px}
+/* portfolio: placeholder cards */
+.lib .card.soon .shot{background:#f6f4ef}
+.lib .card .shot .soon{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#bbb}
+.lib .card .num.soon-t{font-size:13px;color:#aaa}
+.lib .card.soon .shot{flex-direction:column;gap:14px;color:#8a8a8a}
+.lib .card.soon.t1 .shot{background:#f4f1ea}.lib .card.soon.t2 .shot{background:#eef1ec}.lib .card.soon.t3 .shot{background:#edf0f4}
