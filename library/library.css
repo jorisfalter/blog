@@ -269,3 +269,4 @@
 .lib a.card:focus-visible,.lib .sectors a:focus-visible{outline:2px solid #e8571e;outline-offset:6px;border-radius:4px}
 .lib .names a{color:#111;text-decoration:none;border-bottom:1px solid #ddd;transition:border-color .2s}
 .lib .names a:hover{border-color:#e8571e}
+.sector .case-fig{margin:8px 0 36px}.sector .case-fig img{width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,.08)}.sector .case-fig figcaption{font-size:13px;color:#999;margin-top:10px}
