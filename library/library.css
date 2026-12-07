@@ -220,3 +220,7 @@
 .sector .sectors b:after{content:" →";color:#e8571e}
 .sector .sectors span{font-size:14px;line-height:1.45}
 @media(max-width:700px){.sector .sectors{grid-template-columns:1fr}}
+
+/* logo A: orange dot after the name in the nav */
+.navbar-brand a:after{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#e8571e;margin-left:-2px;vertical-align:baseline}
+.sector .langs{font-size:12px;letter-spacing:2px;color:#999;margin:0 0 18px}.sector .langs a{color:#999}.sector .langs b{color:#111;font-weight:600}
