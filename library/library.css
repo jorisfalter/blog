@@ -256,3 +256,10 @@
   .lib .card:first-child { padding-top: 0; }
   .lib .card:last-child { border-bottom: 0; }
 }
+/* case pages */
+.sector .big-quote{margin:8px 0 8px;padding:28px 32px;background:#faf8f4;border:1px solid #efebe3;border-radius:14px;font-family:Georgia,serif;font-size:22px;line-height:1.5;color:#222}
+.sector .big-quote cite{display:block;margin-top:14px;font-family:inherit;font-style:normal;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#999}
+.sector .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.sector .stats b{display:block;font-size:34px;font-weight:200;color:#111}
+.sector .stats span{font-size:14px;color:#666}
+@media(max-width:700px){.sector .stats{grid-template-columns:1fr}.sector .big-quote{font-size:19px;padding:22px}}
