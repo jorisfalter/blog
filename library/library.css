@@ -233,3 +233,19 @@
 .lib .card .num.soon-t{font-size:13px;color:#aaa}
 .lib .card.soon .shot{flex-direction:column;gap:14px;color:#8a8a8a}
 .lib .card.soon.t1 .shot{background:#f4f1ea}.lib .card.soon.t2 .shot{background:#eef1ec}.lib .card.soon.t3 .shot{background:#edf0f4}
+/* from -> to as pairs (reads right on mobile too) */
+.ft { max-width: 900px; margin: 0 auto; }
+.ft-row { display: grid; grid-template-columns: 1fr 40px 1fr; align-items: center; gap: 0 12px; padding: 16px 0; border-bottom: 1px solid #eee; }
+.ft-row p { margin: 0; font-family: Georgia, serif; font-size: 18px; line-height: 1.5; }
+.ft-from { color: #999; }
+.ft-to { color: #111; }
+.ft-arrow { color: #e8571e; text-align: center; font-size: 18px; }
+.ft-head { border-bottom: 0; padding-bottom: 4px; }
+.ft-head p { font-family: inherit; font-size: 11px; letter-spacing: 4px; text-transform: uppercase; color: #999; }
+@media (max-width: 700px) {
+  .ft-head { display: none; }
+  .ft-row { grid-template-columns: 1fr; gap: 6px; padding: 18px 0; }
+  .ft-from { font-size: 16px; }
+  .ft-arrow { text-align: left; font-size: 16px; line-height: 1; }
+  .ft-to { font-size: 19px; }
+}
