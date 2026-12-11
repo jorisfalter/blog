@@ -39,19 +39,25 @@
     },
     {
       "slug": "agent-vps-playbook",
-      "title": "Agent VPS Playbook",
+      "title": "The Agent VPS Playbook",
       "date": "2026-10-23",
-      "summary": "One Markdown file your AI agent follows to lock down a Hetzner server: nothing reachable from the internet, your sites still online. You approve the risky steps.",
+      "summary": "Free. Markdown files your AI agent follows to set up or audit a Hetzner server: nothing reachable from the internet, your sites still online. You approve the risky steps.",
       "md": {
         "repo": "/opt/codex-workspaces/agent-vps-playbook",
         "file": "PLAYBOOK.md",
-        "price": "€19"
+        "free": true,
+        "files": [
+          "PLAYBOOK.md",
+          "GUIDE.md",
+          "LICENSE.md",
+          "CHANGELOG.md"
+        ]
       },
       "related": [
         "server-security"
       ],
       "training": "vps",
-      "unlisted": true
+      "show": true
     },
     {
       "slug": "seo-playbook",
