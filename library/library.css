@@ -274,3 +274,7 @@
 .lib .names a{white-space:nowrap}
 /* library list: the whole row (title and tags) is one link */
 .blog-entry .wrapper{position:relative}.blog-entry .grid-short-intro a::after{content:"";position:absolute;inset:0}
+.lib details.more{border-top:1px solid #eee;padding:14px 0}.lib details.more:last-of-type{border-bottom:1px solid #eee}
+.lib details.more summary{cursor:pointer;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#999;list-style:none}
+.lib details.more summary::-webkit-details-marker{display:none}.lib details.more summary::after{content:" +";color:#e8571e}.lib details.more[open] summary::after{content:" \2013"}
+.lib details.more > :not(summary){margin-top:16px}.lib details.more ul{padding-left:18px}
