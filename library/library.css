@@ -278,3 +278,5 @@
 .lib details.more summary{cursor:pointer;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#999;list-style:none}
 .lib details.more summary::-webkit-details-marker{display:none}.lib details.more summary::after{content:" +";color:#e8571e}.lib details.more[open] summary::after{content:" \2013"}
 .lib details.more > :not(summary){margin-top:16px}.lib details.more ul{padding-left:18px}
+.lib .client-quote{margin:28px 0 8px;padding:22px 26px;background:#faf8f4;border:1px solid #efebe3;border-left:1px solid #efebe3;border-radius:12px;font-family:Georgia,serif;font-size:19px;line-height:1.5;color:#222}
+.lib .client-quote cite{display:block;margin-top:12px;font-family:inherit;font-style:normal;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#999}
