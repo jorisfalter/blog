@@ -95,7 +95,7 @@
 .lib .trio b { display: block; font-size: 15px; color: #111; margin-bottom: 4px; }
 .lib .trio p { margin: 0; font-size: 14px; color: #666; line-height: 1.5; }
 .lib .names { font-size: 17px; color: #111; line-height: 2; }
-.lib .names span { color: #ccc; margin: 0 10px; }
+.lib .names span { color: #ccc; margin: 0 4px; }
 @media (max-width: 600px) { .lib .cards, .lib .trio { grid-template-columns: 1fr; } }
 .diy { font-size: 13px; color: #999; margin-top: 6px; } .diy a { color: #555; border-bottom: 1px solid #ddd; } .diy a:hover { color: #111; text-decoration: none; border-color: #111; }
 .todo { background: #fff6d6; color: #8a6d00; padding: 1px 6px; border-radius: 2px; font-family: -apple-system, sans-serif; font-size: 13px; }
@@ -267,5 +267,14 @@
 /* no focus box after a mouse click; keyboard focus stays visible */
 .lib a.card:focus,.lib .sectors a:focus{outline:none}
 .lib a.card:focus-visible,.lib .sectors a:focus-visible{outline:2px solid #e8571e;outline-offset:6px;border-radius:4px}
+.lib .names a{color:#111;text-decoration:none;border-bottom:1px solid #ddd;transition:border-color .2s}
+.lib .names a:hover{border-color:#e8571e}
 .sector .case-fig{margin:8px 0 36px}.sector .case-fig img{width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,.08)}.sector .case-fig figcaption{font-size:13px;color:#999;margin-top:10px}
 .lib .prompt-line{font-size:15px;color:#555;margin:16px 0 8px}.lib .prompt-line code{background:#f6f6f6;color:#111;padding:3px 6px;border-radius:4px;font-size:13px;word-break:break-all}
+.lib .names a{white-space:nowrap}
+/* library list: the whole row (title and tags) is one link */
+.blog-entry .wrapper{position:relative}.blog-entry .grid-short-intro a::after{content:"";position:absolute;inset:0}
+.lib details.more{border-top:1px solid #eee;padding:14px 0}.lib details.more:last-of-type{border-bottom:1px solid #eee}
+.lib details.more summary{cursor:pointer;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#999;list-style:none}
+.lib details.more summary::-webkit-details-marker{display:none}.lib details.more summary::after{content:" +";color:#e8571e}.lib details.more[open] summary::after{content:" \2013"}
+.lib details.more > :not(summary){margin-top:16px}.lib details.more ul{padding-left:18px}

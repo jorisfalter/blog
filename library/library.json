@@ -41,7 +41,7 @@
       "slug": "agent-vps-playbook",
       "title": "The Agent VPS Playbook",
       "date": "2026-10-23",
-      "summary": "Free. Markdown files your AI agent follows to set up or audit a Hetzner server: nothing reachable from the internet, your sites still online. You approve the risky steps.",
+      "summary": "Give it to your AI agent. It locks down your Hetzner server: nothing reachable from the internet, your sites still online.",
       "md": {
         "repo": "/opt/codex-workspaces/agent-vps-playbook",
         "file": "PLAYBOOK.md",
