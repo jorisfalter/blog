@@ -175,7 +175,7 @@
     }
   ],
   "trainings": {
-    "_cta": "Want this set up with your team? Session: {title}, from $290.",
+    "_cta": "Want this set up with your team? Session: {title}, from $490.",
     "vps": {
       "title": "Your own Hetzner VPS with Claude agents",
       "line": "Your own private server, locked down, your sites live, and Claude Code agents working around the clock."
