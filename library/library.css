@@ -280,6 +280,6 @@
 .lib details.more > :not(summary){margin-top:16px}.lib details.more ul{padding-left:18px}
 .lib .client-quote{margin:28px 0 8px;padding:22px 26px;background:#faf8f4;border:1px solid #efebe3;border-left:1px solid #efebe3;border-radius:12px;font-family:Georgia,serif;font-size:19px;line-height:1.5;color:#222}
 .lib .client-quote cite{display:block;margin-top:12px;font-family:inherit;font-style:normal;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#999}
-body:not(.hero-page)>nav.navbar{position:sticky;top:0;z-index:100}
+@media(min-width:768px){body:not(.hero-page)>nav.navbar{position:sticky;top:0;z-index:100}}
 .navbar .nav-book a{color:#e8571e!important}
 .navbar .nav-book a:hover{color:#111!important}
